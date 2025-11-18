@@ -1,0 +1,19 @@
+{
+  "name": "auctionsample",
+  "private": true,
+  "version": "0.1.0",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "test": "tsx createAuctionSimple.ts"
+  },
+  "dependencies": {
+    "@whetstone-research/doppler-sdk": "0.0.1-alpha.58",
+    "dotenv": "^17.2.3",
+    "viem": "2.39"
+  },
+  "devDependencies": {
+    "@types/node": "^24.7.2",
+    "tsx": "^4.20.6"
+  }
+}
